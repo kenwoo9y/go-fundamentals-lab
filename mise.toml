@@ -19,6 +19,10 @@ run = "golangci-lint run ./..."
 description = "Run go test"
 run = "go test ./..."
 
+[tasks.bench]
+description = "Run benchmarks with allocation stats"
+run = "go test -run '^$' -bench . -benchmem ./..."
+
 [tasks.build]
 description = "Build all packages"
 run = "go build -o bin/ ./..."

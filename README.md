@@ -23,6 +23,7 @@ mise run fmt    # gofmt
 mise run vet    # go vet
 mise run lint   # golangci-lint
 mise run test   # go test
+mise run bench  # go test -bench (ベンチマーク)
 mise run build  # go build
 mise run tidy   # go mod tidy
 ```
